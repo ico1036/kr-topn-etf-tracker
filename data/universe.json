@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:54:26+00:00",
+  "generated_at": "2026-12-16T19:06:18+00:00",
   "schema_version": "1.0",
   "note": "압축형 ETF 리밸런싱 트래커. 각 필드는 출처(source_tier)·confidence와 함께 저장. constituents가 비어있으면 Round 2 수집 대기.",
   "etfs": [
