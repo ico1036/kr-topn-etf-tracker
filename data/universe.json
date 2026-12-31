@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:27:54+00:00",
+  "generated_at": "2026-12-31T16:41:42+00:00",
   "schema_version": "1.0",
   "note": "압축형 ETF 리밸런싱 트래커. 각 필드는 출처(source_tier)·confidence와 함께 저장. constituents가 비어있으면 Round 2 수집 대기.",
   "etfs": [
@@ -13,7 +13,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 10,
       "aum_krw_eok": 66450.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (4월·10월)",
         "months": [
@@ -30,68 +30,68 @@
           "rank": 1,
           "name": "삼성전자",
           "code": "005930",
-          "weight": 26.38
+          "weight": 26.26
         },
         {
           "rank": 2,
           "name": "SK하이닉스",
           "code": "000660",
-          "weight": 26.31
+          "weight": 26.16
         },
         {
           "rank": 3,
           "name": "SK스퀘어",
           "code": "402340",
-          "weight": 23.75
+          "weight": 23.52
         },
         {
           "rank": 4,
           "name": "한미반도체",
           "code": "042700",
-          "weight": 5.22
+          "weight": 5.28
         },
         {
           "rank": 5,
           "name": "주성엔지니어링",
           "code": "036930",
-          "weight": 4.17
+          "weight": 4.31
         },
         {
           "rank": 6,
           "name": "이수페타시스",
           "code": "007660",
-          "weight": 3.62
+          "weight": 3.66
         },
         {
           "rank": 7,
           "name": "리노공업",
           "code": "058470",
-          "weight": 2.35
+          "weight": 2.44
         },
         {
           "rank": 8,
           "name": "이오테크닉스",
           "code": "039030",
-          "weight": 2.2
+          "weight": 2.27
         },
         {
           "rank": 9,
           "name": "DB하이텍",
           "code": "000990",
-          "weight": 2.06
+          "weight": 2.1
         },
         {
           "rank": 10,
           "name": "원익IPS",
           "code": "240810",
-          "weight": 2.0
+          "weight": 2.03
         }
       ],
       "confidence": "High",
       "data_quality": {
         "invariants_passed": [
           "AUM 2소스 근접",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일 정정: 10-16→10-12(만기 익주 월요일)",
           "리밸일정 확보(T0 방법론 원문)",
           "리밸주기 방법론 일치",
@@ -136,7 +136,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 10,
       "aum_krw_eok": 4732.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (4월·10월)",
         "months": [
@@ -183,7 +183,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 10,
       "aum_krw_eok": 5709.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (4월·10월) — 기초 승계, 커버드콜 오버레이는 액티브",
         "months": [
@@ -230,7 +230,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 15,
       "aum_krw_eok": 26978.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (6월·12월)",
         "months": [
@@ -407,6 +407,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -504,7 +505,7 @@
       "index_provider": "Akros",
       "constituent_count": 10,
       "aum_krw_eok": 1509.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (3·6·9·12월, 미국 옵션만기일)",
         "months": [
@@ -629,7 +630,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 10,
       "aum_krw_eok": 37041.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (1·4·7·10월)",
         "months": [
@@ -765,7 +766,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 10,
       "aum_krw_eok": 1264.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (1·4·7·10월)",
         "months": [
@@ -784,67 +785,67 @@
           "rank": 1,
           "name": "삼성전자",
           "code": "005930",
-          "weight": 17.21
+          "weight": 17.02
         },
         {
           "rank": 2,
           "name": "SK하이닉스",
           "code": "000660",
-          "weight": 16.72
+          "weight": 16.52
         },
         {
           "rank": 3,
           "name": "SK스퀘어",
           "code": "402340",
-          "weight": 10.89
+          "weight": 10.72
         },
         {
           "rank": 4,
           "name": "한미반도체",
           "code": "042700",
-          "weight": 9.94
+          "weight": 9.99
         },
         {
           "rank": 5,
           "name": "제주반도체",
           "code": "080220",
-          "weight": 9.32
+          "weight": 9.46
         },
         {
           "rank": 6,
           "name": "ISC",
           "code": "095340",
-          "weight": 8.64
+          "weight": 8.75
         },
         {
           "rank": 7,
           "name": "원익IPS",
           "code": "240810",
-          "weight": 8.45
+          "weight": 8.54
         },
         {
           "rank": 8,
-          "name": "파두",
-          "code": "440110",
-          "weight": 6.69
+          "name": "테크윙",
+          "code": "089030",
+          "weight": 6.75
         },
         {
           "rank": 9,
-          "name": "테크윙",
-          "code": "089030",
-          "weight": 6.6
+          "name": "파두",
+          "code": "440110",
+          "weight": 6.55
         },
         {
           "rank": 10,
           "name": "와이씨",
           "code": "232140",
-          "weight": 4.85
+          "weight": 5.0
         }
       ],
       "confidence": "High",
       "data_quality": {
         "invariants_passed": [
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(T0 방법론 원문)",
           "비중합=100.0%±0.5",
           "임박: 2026-07-13 정기변경(D-8)",
@@ -887,7 +888,7 @@
       "index_provider": "Solactive",
       "constituent_count": 15,
       "aum_krw_eok": 150.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (2·5·8·11월 말) + 월별 IPO 패스트엔트리",
         "months": [
@@ -1070,6 +1071,7 @@
           "구성종목 stale(176일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(177일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(178일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -1162,7 +1164,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 20,
       "aum_krw_eok": 7621.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (3·6·9·12월)",
         "months": [
@@ -1371,6 +1373,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -1463,7 +1466,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 20,
       "aum_krw_eok": 1989.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (1·4·7·10월)",
         "months": [
@@ -1677,6 +1680,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -1770,7 +1774,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 13,
       "aum_krw_eok": 9364.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (2·5·8·11월)",
         "months": [
@@ -1918,7 +1922,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 10,
       "aum_krw_eok": 3768.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (6월·12월)",
         "months": [
@@ -1935,49 +1939,49 @@
           "rank": 1,
           "name": "HD현대중공업",
           "code": "329180",
-          "weight": 25.45
+          "weight": 25.18
         },
         {
           "rank": 2,
           "name": "HD한국조선해양",
           "code": "009540",
-          "weight": 22.0
+          "weight": 21.96
         },
         {
           "rank": 3,
           "name": "한화오션",
           "code": "042660",
-          "weight": 18.36
+          "weight": 18.4
         },
         {
           "rank": 4,
           "name": "삼성중공업",
           "code": "010140",
-          "weight": 15.91
+          "weight": 15.89
         },
         {
           "rank": 5,
           "name": "HD현대마린솔루션",
           "code": "443060",
-          "weight": 10.62
+          "weight": 10.98
         },
         {
           "rank": 6,
           "name": "한화엔진",
           "code": "082740",
-          "weight": 2.9
+          "weight": 2.87
         },
         {
           "rank": 7,
           "name": "대한조선",
           "code": "439260",
-          "weight": 1.76
+          "weight": 1.73
         },
         {
           "rank": 8,
           "name": "HD현대마린엔진",
           "code": "071970",
-          "weight": 1.52
+          "weight": 1.51
         },
         {
           "rank": 9,
@@ -1996,7 +2000,7 @@
       "data_quality": {
         "invariants_passed": [
           "AUM 기준일 명확",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(T1 투자설명서+T2 교차)",
           "비중합 검증 통과(±0.5%)",
           "종목수=10",
@@ -2034,7 +2038,7 @@
       "index_provider": "KRX",
       "constituent_count": 10,
       "aum_krw_eok": 1425.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 분기 (실시월 미확인)",
         "months": [
@@ -2053,55 +2057,55 @@
           "rank": 1,
           "name": "HD한국조선해양",
           "code": "009540",
-          "weight": 22.15
+          "weight": 22.18
         },
         {
           "rank": 2,
           "name": "한화오션",
           "code": "042660",
-          "weight": 21.84
+          "weight": 21.95
         },
         {
           "rank": 3,
           "name": "HD현대중공업",
           "code": "329180",
-          "weight": 21.47
+          "weight": 21.3
         },
         {
           "rank": 4,
           "name": "삼성중공업",
           "code": "010140",
-          "weight": 18.92
+          "weight": 18.96
         },
         {
           "rank": 5,
           "name": "한화엔진",
           "code": "082740",
-          "weight": 5.88
+          "weight": 5.83
         },
         {
           "rank": 6,
           "name": "HD현대마린엔진",
           "code": "071970",
-          "weight": 3.96
+          "weight": 3.94
         },
         {
           "rank": 7,
           "name": "HD현대마린솔루션",
           "code": "443060",
-          "weight": 2.12
+          "weight": 2.2
         },
         {
           "rank": 8,
           "name": "HJ중공업",
           "code": "097230",
-          "weight": 1.89
+          "weight": 1.88
         },
         {
           "rank": 9,
           "name": "대한조선",
           "code": "439260",
-          "weight": 1.27
+          "weight": 1.26
         },
         {
           "rank": 10,
@@ -2115,7 +2119,7 @@
         "invariants_passed": [
           "KRX 지수(공신력 높음)",
           "T0 공식 PDF API",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "비중합 검증 통과(±0.5%)",
           "종목수=10",
           "주식 10종=TOP10 규칙 일치"
@@ -2160,7 +2164,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 10,
       "aum_krw_eok": 2760.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (6월·12월)",
         "months": [
@@ -2175,45 +2179,45 @@
       "constituents": [
         {
           "rank": 1,
-          "name": "한화에어로스페이스",
-          "code": "012450",
-          "weight": 19.65
+          "name": "한국항공우주",
+          "code": "047810",
+          "weight": 19.34
         },
         {
           "rank": 2,
-          "name": "한국항공우주",
-          "code": "047810",
-          "weight": 19.51
+          "name": "LIG디펜스앤에어로스페이스",
+          "code": "079550",
+          "weight": 19.25
         },
         {
           "rank": 3,
-          "name": "LIG디펜스앤에어로스페이스",
-          "code": "079550",
-          "weight": 19.07
+          "name": "한화에어로스페이스",
+          "code": "012450",
+          "weight": 19.23
         },
         {
           "rank": 4,
           "name": "현대로템",
           "code": "064350",
-          "weight": 18.86
+          "weight": 18.71
         },
         {
           "rank": 5,
           "name": "한화시스템",
           "code": "272210",
-          "weight": 16.81
+          "weight": 17.42
         },
         {
           "rank": 6,
           "name": "풍산",
           "code": "103140",
-          "weight": 2.77
+          "weight": 2.69
         },
         {
           "rank": 7,
           "name": "스피어",
           "code": "347700",
-          "weight": 1.36
+          "weight": 1.38
         },
         {
           "rank": 8,
@@ -2225,20 +2229,20 @@
           "rank": 9,
           "name": "아이쓰리시스템",
           "code": "214430",
-          "weight": 0.67
+          "weight": 0.68
         },
         {
           "rank": 10,
           "name": "퍼스텍",
           "code": "010820",
-          "weight": 0.11
+          "weight": 0.12
         }
       ],
       "confidence": "Med",
       "data_quality": {
         "invariants_passed": [
           "T0 공식 PDF API",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(주기 2소스)",
           "비중합 검증 통과(±0.5%)",
           "종목수=10",
@@ -2283,7 +2287,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 10,
       "aum_krw_eok": 279.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (6월·12월)",
         "months": [
@@ -2384,7 +2388,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 15,
       "aum_krw_eok": 4890.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (6월·12월)",
         "months": [
@@ -2567,6 +2571,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -2659,7 +2664,7 @@
       "index_provider": "KRX",
       "constituent_count": 10,
       "aum_krw_eok": 2625.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (3월·9월)",
         "months": [
@@ -2676,61 +2681,61 @@
           "rank": 1,
           "name": "셀트리온",
           "code": "068270",
-          "weight": 31.16
+          "weight": 30.85
         },
         {
           "rank": 2,
           "name": "삼성바이오로직스",
           "code": "207940",
-          "weight": 25.88
+          "weight": 26.83
         },
         {
           "rank": 3,
           "name": "알테오젠",
           "code": "196170",
-          "weight": 17.07
+          "weight": 16.46
         },
         {
           "rank": 4,
           "name": "유한양행",
           "code": "000100",
-          "weight": 4.92
+          "weight": 4.83
         },
         {
           "rank": 5,
-          "name": "SK바이오팜",
-          "code": "326030",
-          "weight": 4.1
+          "name": "삼천당제약",
+          "code": "000250",
+          "weight": 4.04
         },
         {
           "rank": 6,
-          "name": "HLB",
-          "code": "028300",
-          "weight": 4.03
+          "name": "SK바이오팜",
+          "code": "326030",
+          "weight": 4.0
         },
         {
           "rank": 7,
-          "name": "삼천당제약",
-          "code": "000250",
-          "weight": 3.77
+          "name": "HLB",
+          "code": "028300",
+          "weight": 3.96
         },
         {
           "rank": 8,
           "name": "한미약품",
           "code": "128940",
-          "weight": 3.18
+          "weight": 3.12
         },
         {
           "rank": 9,
           "name": "삼성에피스홀딩스",
           "code": "0126Z0",
-          "weight": 2.89
+          "weight": 2.98
         },
         {
           "rank": 10,
           "name": "에이비엘바이오",
           "code": "298380",
-          "weight": 2.58
+          "weight": 2.51
         }
       ],
       "confidence": "High",
@@ -2738,7 +2743,7 @@
         "invariants_passed": [
           "AUM 기준일 명확",
           "KRX 지수",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(패밀리 규칙)",
           "비중합 검증 통과(±0.5%)",
           "종목수=10",
@@ -2778,7 +2783,7 @@
       "index_provider": "KRX",
       "constituent_count": 23,
       "aum_krw_eok": 480.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "액티브 (수시 리밸)",
         "months": [],
@@ -3003,6 +3008,7 @@
           "구성종목 stale(176일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(177일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(178일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -3090,7 +3096,7 @@
       "index_provider": "KRX",
       "constituent_count": 10,
       "aum_krw_eok": 358.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (3월·9월)",
         "months": [
@@ -3107,68 +3113,68 @@
           "rank": 1,
           "name": "서진시스템",
           "code": "178320",
-          "weight": 23.44
+          "weight": 24.91
         },
         {
           "rank": 2,
           "name": "카카오",
           "code": "035720",
-          "weight": 22.02
+          "weight": 21.84
         },
         {
           "rank": 3,
           "name": "NAVER",
           "code": "035420",
-          "weight": 18.57
+          "weight": 17.98
         },
         {
           "rank": 4,
           "name": "안랩",
           "code": "053800",
-          "weight": 11.33
+          "weight": 11.26
         },
         {
           "rank": 5,
           "name": "대한광통신",
           "code": "010170",
-          "weight": 10.48
+          "weight": 10.14
         },
         {
           "rank": 6,
           "name": "케이엠더블유",
           "code": "032500",
-          "weight": 4.35
+          "weight": 4.2
         },
         {
           "rank": 7,
           "name": "인텔리안테크",
           "code": "189300",
-          "weight": 3.58
+          "weight": 3.46
         },
         {
           "rank": 8,
           "name": "쏠리드",
           "code": "050890",
-          "weight": 3.4
+          "weight": 3.37
         },
         {
           "rank": 9,
           "name": "피노",
           "code": "033790",
-          "weight": 1.8
+          "weight": 1.77
         },
         {
           "rank": 10,
           "name": "삼지전자",
           "code": "037460",
-          "weight": 0.93
+          "weight": 0.95
         }
       ],
       "confidence": "High",
       "data_quality": {
         "invariants_passed": [
           "KRX 지수",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(패밀리 규칙)",
           "비중합 검증 통과(±0.5%)",
           "종목수=10",
@@ -3203,7 +3209,7 @@
       "index_provider": "KRX",
       "constituent_count": 10,
       "aum_krw_eok": 189.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (3월·9월)",
         "months": [
@@ -3220,68 +3226,68 @@
           "rank": 1,
           "name": "크래프톤",
           "code": "259960",
-          "weight": 25.63
+          "weight": 25.65
         },
         {
           "rank": 2,
           "name": "넷마블",
           "code": "251270",
-          "weight": 23.91
+          "weight": 24.02
         },
         {
           "rank": 3,
           "name": "NC",
           "code": "036570",
-          "weight": 23.29
+          "weight": 23.4
         },
         {
           "rank": 4,
           "name": "펄어비스",
           "code": "263750",
-          "weight": 6.95
+          "weight": 6.93
         },
         {
           "rank": 5,
           "name": "NHN",
           "code": "181710",
-          "weight": 6.28
+          "weight": 6.63
         },
         {
           "rank": 6,
-          "name": "더블유게임즈",
-          "code": "192080",
-          "weight": 4.17
+          "name": "카카오게임즈",
+          "code": "293490",
+          "weight": 3.9
         },
         {
           "rank": 7,
-          "name": "카카오게임즈",
-          "code": "293490",
-          "weight": 3.78
+          "name": "더블유게임즈",
+          "code": "192080",
+          "weight": 3.61
         },
         {
           "rank": 8,
           "name": "시프트업",
           "code": "462870",
-          "weight": 2.43
+          "weight": 2.42
         },
         {
           "rank": 9,
           "name": "위메이드",
           "code": "112040",
-          "weight": 2.12
+          "weight": 2.02
         },
         {
           "rank": 10,
           "name": "넥슨게임즈",
           "code": "225570",
-          "weight": 1.19
+          "weight": 1.18
         }
       ],
       "confidence": "High",
       "data_quality": {
         "invariants_passed": [
           "KRX 지수",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(패밀리 규칙)",
           "비중합 검증 통과(±0.5%)",
           "종목수=10",
@@ -3316,7 +3322,7 @@
       "index_provider": "Solactive(KEDI)",
       "constituent_count": 10,
       "aum_krw_eok": 51.8,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (2·5·8·11월 첫째 수요일)",
         "months": [
@@ -3440,7 +3446,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 10,
       "aum_krw_eok": 8042.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (6월·12월)",
         "months": [
@@ -3457,68 +3463,68 @@
           "rank": 1,
           "name": "신한지주",
           "code": "055550",
-          "weight": 14.99
+          "weight": 14.95
         },
         {
           "rank": 2,
           "name": "기업은행",
           "code": "024110",
-          "weight": 14.86
+          "weight": 14.93
         },
         {
           "rank": 3,
           "name": "KB금융",
           "code": "105560",
-          "weight": 14.78
+          "weight": 14.69
         },
         {
           "rank": 4,
           "name": "우리금융지주",
           "code": "316140",
-          "weight": 14.63
+          "weight": 14.53
         },
         {
           "rank": 5,
           "name": "하나금융지주",
           "code": "086790",
-          "weight": 14.34
+          "weight": 14.33
         },
         {
           "rank": 6,
           "name": "JB금융지주",
           "code": "175330",
-          "weight": 6.54
+          "weight": 6.57
         },
         {
           "rank": 7,
           "name": "BNK금융지주",
           "code": "138930",
-          "weight": 6.14
+          "weight": 6.16
         },
         {
           "rank": 8,
           "name": "DB손해보험",
           "code": "005830",
-          "weight": 5.48
+          "weight": 5.51
         },
         {
           "rank": 9,
           "name": "NH투자증권",
           "code": "005940",
-          "weight": 5.34
+          "weight": 5.38
         },
         {
           "rank": 10,
           "name": "iM금융지주",
           "code": "139130",
-          "weight": 2.73
+          "weight": 2.76
         }
       ],
       "confidence": "High",
       "data_quality": {
         "invariants_passed": [
           "FnGuide 지수",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(T0 방법론 원문)",
           "비중합 검증 통과(±0.5%)",
           "종목수=10",
@@ -3556,7 +3562,7 @@
       "index_provider": "Akros(KIS계열)",
       "constituent_count": 15,
       "aum_krw_eok": 1155.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (3·6·9·12월 말 D+3)",
         "months": [
@@ -3737,6 +3743,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -3829,7 +3836,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 32,
       "aum_krw_eok": 10760.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "액티브 (벤치마크: 연 2회 6·12월)",
         "months": [],
@@ -4104,6 +4111,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -4196,7 +4204,7 @@
       "index_provider": "KIS/자체",
       "constituent_count": 16,
       "aum_krw_eok": 57.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "액티브 (수시 리밸)",
         "months": [],
@@ -4375,6 +4383,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -4462,7 +4471,7 @@
       "index_provider": "KRX",
       "constituent_count": 10,
       "aum_krw_eok": 6657.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (3월·9월)",
         "months": [
@@ -4479,61 +4488,61 @@
           "rank": 1,
           "name": "LG에너지솔루션",
           "code": "373220",
-          "weight": 27.4
+          "weight": 27.51
         },
         {
           "rank": 2,
-          "name": "삼성SDI",
-          "code": "006400",
-          "weight": 24.17
+          "name": "POSCO홀딩스",
+          "code": "005490",
+          "weight": 23.64
         },
         {
           "rank": 3,
-          "name": "POSCO홀딩스",
-          "code": "005490",
-          "weight": 23.54
+          "name": "삼성SDI",
+          "code": "006400",
+          "weight": 23.59
         },
         {
           "rank": 4,
           "name": "LG화학",
           "code": "051910",
-          "weight": 6.82
+          "weight": 6.81
         },
         {
           "rank": 5,
           "name": "에코프로",
           "code": "086520",
-          "weight": 4.18
+          "weight": 4.35
         },
         {
           "rank": 6,
           "name": "SK이노베이션",
           "code": "096770",
-          "weight": 4.1
+          "weight": 4.09
         },
         {
           "rank": 7,
-          "name": "포스코퓨처엠",
-          "code": "003670",
-          "weight": 3.64
+          "name": "에코프로비엠",
+          "code": "247540",
+          "weight": 3.87
         },
         {
           "rank": 8,
-          "name": "에코프로비엠",
-          "code": "247540",
-          "weight": 3.63
+          "name": "포스코퓨처엠",
+          "code": "003670",
+          "weight": 3.66
         },
         {
           "rank": 9,
           "name": "엘앤에프",
           "code": "066970",
-          "weight": 1.35
+          "weight": 1.34
         },
         {
           "rank": 10,
           "name": "SKC",
           "code": "011790",
-          "weight": 1.01
+          "weight": 1.0
         }
       ],
       "confidence": "High",
@@ -4541,7 +4550,7 @@
         "invariants_passed": [
           "AUM 기준일 명확",
           "KRX 지수",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(3·9월 만기 D+1)",
           "비중합 검증 통과(±0.5%)",
           "종목수=10",
@@ -4579,7 +4588,7 @@
       "index_provider": "KRX",
       "constituent_count": 10,
       "aum_krw_eok": 1570.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (3월·9월)",
         "months": [
@@ -4626,7 +4635,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 10,
       "aum_krw_eok": 578.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (2·5·8·11월 말)",
         "months": [
@@ -4645,68 +4654,68 @@
           "rank": 1,
           "name": "LG에너지솔루션",
           "code": "373220",
-          "weight": 15.43
+          "weight": 15.37
         },
         {
           "rank": 2,
           "name": "POSCO홀딩스",
           "code": "005490",
-          "weight": 14.82
+          "weight": 14.77
         },
         {
           "rank": 3,
           "name": "삼성SDI",
           "code": "006400",
-          "weight": 14.73
+          "weight": 14.27
         },
         {
           "rank": 4,
-          "name": "SK이노베이션",
-          "code": "096770",
-          "weight": 12.39
+          "name": "에코프로",
+          "code": "086520",
+          "weight": 12.52
         },
         {
           "rank": 5,
-          "name": "에코프로",
-          "code": "086520",
-          "weight": 12.12
+          "name": "SK이노베이션",
+          "code": "096770",
+          "weight": 12.25
         },
         {
           "rank": 6,
-          "name": "포스코퓨처엠",
-          "code": "003670",
-          "weight": 10.59
+          "name": "에코프로비엠",
+          "code": "247540",
+          "weight": 10.87
         },
         {
           "rank": 7,
-          "name": "에코프로비엠",
-          "code": "247540",
-          "weight": 10.28
+          "name": "포스코퓨처엠",
+          "code": "003670",
+          "weight": 10.54
         },
         {
           "rank": 8,
           "name": "엘앤에프",
           "code": "066970",
-          "weight": 3.54
+          "weight": 3.47
         },
         {
           "rank": 9,
           "name": "SKC",
           "code": "011790",
-          "weight": 2.58
+          "weight": 2.53
         },
         {
           "rank": 10,
           "name": "한솔케미칼",
           "code": "014680",
-          "weight": 2.56
+          "weight": 2.48
         }
       ],
       "confidence": "High",
       "data_quality": {
         "invariants_passed": [
           "AUM 기준일 명확",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(T1 투자설명서)",
           "만기일 비연동 확인",
           "비중합=100.0%±0.5",
@@ -4744,7 +4753,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 10,
       "aum_krw_eok": 332.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (2·5·8·11월 말)",
         "months": [
@@ -4793,7 +4802,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 10,
       "aum_krw_eok": 1735.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (1·4·7·10월 첫 영업일)",
         "months": [
@@ -4812,43 +4821,43 @@
           "rank": 1,
           "name": "POSCO홀딩스",
           "code": "005490",
-          "weight": 19.03
+          "weight": 18.73
         },
         {
           "rank": 2,
           "name": "LG화학",
           "code": "051910",
-          "weight": 17.14
+          "weight": 16.79
         },
         {
           "rank": 3,
-          "name": "포스코퓨처엠",
-          "code": "003670",
-          "weight": 15.59
+          "name": "에코프로비엠",
+          "code": "247540",
+          "weight": 15.74
         },
         {
           "rank": 4,
-          "name": "에코프로비엠",
-          "code": "247540",
-          "weight": 15.06
+          "name": "포스코퓨처엠",
+          "code": "003670",
+          "weight": 15.33
         },
         {
           "rank": 5,
           "name": "에코프로",
           "code": "086520",
-          "weight": 14.43
+          "weight": 14.72
         },
         {
           "rank": 6,
           "name": "엘앤에프",
           "code": "066970",
-          "weight": 7.97
+          "weight": 7.72
         },
         {
           "rank": 7,
           "name": "나노신소재",
           "code": "121600",
-          "weight": 4.01
+          "weight": 4.06
         },
         {
           "rank": 8,
@@ -4860,13 +4869,13 @@
           "rank": 9,
           "name": "대주전자재료",
           "code": "078600",
-          "weight": 2.28
+          "weight": 2.29
         },
         {
           "rank": 10,
           "name": "코스모신소재",
           "code": "005070",
-          "weight": 1.98
+          "weight": 2.08
         }
       ],
       "confidence": "High",
@@ -4874,7 +4883,7 @@
         "invariants_passed": [
           "AUM 확보(T1 네이버)",
           "T0 공식 PDF API",
-          "구성종목 as_of 2026-12-30",
+          "구성종목 as_of 2026-12-31",
           "리밸일정 확보(T0 방법론 원문)",
           "비중합 검증 통과(±0.5%)",
           "종목수=10(지수명)",
@@ -4916,7 +4925,7 @@
       "index_provider": "FnGuide",
       "constituent_count": 10,
       "aum_krw_eok": 1946.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (6월·12월)",
         "months": [
@@ -5070,6 +5079,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -5162,7 +5172,7 @@
       "index_provider": "KIS(iSelect)",
       "constituent_count": 12,
       "aum_krw_eok": 25610.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 2회 (6월·12월)",
         "months": [
@@ -5322,6 +5332,7 @@
           "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(180일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(181일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(20일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
@@ -5419,7 +5430,7 @@
       "index_provider": "KRX-Akros",
       "constituent_count": 15,
       "aum_krw_eok": 5187.0,
-      "aum_asof": "2026-12-30",
+      "aum_asof": "2026-12-31",
       "rebalance": {
         "frequency_label": "연 4회 (3·6·9·12월)",
         "months": [
@@ -5602,6 +5613,7 @@
           "구성종목 stale(176일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(177일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(178일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
+          "구성종목 stale(179일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(17일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(18일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
           "구성종목 stale(19일) — 전량 재수집 필요(KODEX/ACE는 로컬 브라우저)",
